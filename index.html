@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The community wiki for Sus Horror.">
+<title>Sus Horror Wiki</title>
+<style>
+:root{--bg:#f5f6f7;--panel:#fff;--ink:#202122;--muted:#72777d;--line:#c8ccd1;--blue:#3366cc;--blue2:#eaf3ff;--nav:#eaecf0;--shadow:0 1px 3px #00000012}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.top{background:#17191d;color:#fff;border-bottom:4px solid #9edcf4}
+.top-inner{max-width:1380px;margin:auto;padding:16px 24px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:14px;min-width:250px}.brand img{width:76px;height:60px;object-fit:contain;background:#000;border-radius:5px}.brand-title{font-size:23px;font-weight:700;letter-spacing:.3px}.brand-sub{font-size:12px;color:#c5c9ce}
+.search{flex:1;display:flex;max-width:560px}.search input{width:100%;padding:11px 13px;border:1px solid #8b929a;border-radius:4px 0 0 4px;font-size:14px}.search button{padding:0 18px;border:0;background:#9edcf4;color:#101820;font-weight:700;border-radius:0 4px 4px 0;cursor:pointer}
+.lang{margin-left:auto;background:#292d33;color:white;border:1px solid #626a73;padding:9px 12px;border-radius:4px;cursor:pointer}
+.layout{max-width:1380px;margin:22px auto;padding:0 24px;display:grid;grid-template-columns:220px minmax(0,1fr) 210px;gap:22px}
+.side,.rightbox,.card,.article{background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow)}
+.side{padding:15px;height:max-content;position:sticky;top:16px}.side h3,.rightbox h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted)}
+.navlink{display:block;padding:7px 9px;border-radius:4px;color:#202122}.navlink:hover,.navlink.active{background:var(--blue2);text-decoration:none;color:#174ea6}
+.navgroup{margin:15px 0 5px;padding:0 9px;color:#72777d;font-size:12px;font-weight:bold;text-transform:uppercase}
+.article{padding:26px 30px;min-height:680px}.crumb{font-size:12px;color:var(--muted);margin-bottom:8px}.title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:32px;font-weight:400;margin:0}.tag{background:#eaf3ff;color:#2457a7;padding:4px 9px;border-radius:3px;font-size:12px;white-space:nowrap}
+.welcome{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(190px,.7fr);gap:22px;align-items:center;background:linear-gradient(120deg,#f3fbff,#fff);border:1px solid #b8ddeb;padding:20px;margin:14px 0 22px}
+.welcome h2{margin:0 0 8px;font-size:23px}.welcome p{margin:0;color:#454b52}.welcome img{width:100%;max-height:160px;object-fit:contain;background:#000;border-radius:4px}
+.notice{border-left:4px solid #9edcf4;background:#f2faff;padding:12px 15px;margin:18px 0;color:#39434c}
+.section-title{font-size:21px;font-weight:400;border-bottom:1px solid var(--line);padding-bottom:6px;margin:25px 0 13px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tile{border:1px solid var(--line);padding:14px;border-radius:4px;background:#fff;min-height:105px}.tile strong{display:block;font-size:16px;margin-bottom:5px}.tile span{font-size:13px;color:var(--muted)}
+.rightbox{padding:15px;height:max-content}.rightbox p{font-size:13px;color:#54595d;margin:8px 0}.rightbox img{width:100%;background:#000;object-fit:contain;border-radius:3px;margin:6px 0 10px}
+.footer{max-width:1380px;margin:0 auto 25px;padding:16px 24px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}
+.hidden{display:none!important}.results{margin-top:12px}.result{padding:10px;border-bottom:1px solid var(--line)}.result small{display:block;color:var(--muted)}
+@media(max-width:1000px){.layout{grid-template-columns:190px minmax(0,1fr)}.rightbox{display:none}}
+@media(max-width:700px){.top-inner{flex-wrap:wrap;padding:13px 15px}.brand{min-width:0}.brand-title{font-size:19px}.search{order:3;max-width:none;flex-basis:100%}.layout{display:block;padding:0 12px;margin:12px auto}.side{position:static;margin-bottom:12px}.side nav{display:grid;grid-template-columns:repeat(2,1fr)}.navgroup{grid-column:1/-1}.article{padding:20px 17px}.tiles{grid-template-columns:repeat(2,1fr)}.welcome{grid-template-columns:1fr}.welcome img{max-height:120px}.footer{padding:14px;display:block}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner">
+  <div class="brand"><img src="assets/sus-horror-logo.webp" alt="Sus Horror logo"><div><div class="brand-title">Sus Horror Wiki</div><div class="brand-sub" data-i18n="subtitle">The community encyclopedia</div></div></div>
+  <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search Sus Horror Wiki…" aria-label="Search"><button data-i18n="searchBtn">Search</button></form>
+  <button class="lang" id="langBtn" aria-label="Change language">Русский</button>
+</div></header>
+<div class="layout">
+<aside class="side"><h3 data-i18n="navigation">Navigation</h3><nav>
+<a class="navlink active" href="#" data-page="home" data-i18n="home">Main page</a>
+<a class="navlink" href="#" data-page="characters" data-i18n="characters">Characters</a>
+<a class="navlink" href="#" data-page="monsters" data-i18n="monsters">Monsters</a>
+<a class="navlink" href="#" data-page="locations" data-i18n="locations">Locations</a>
+<a class="navlink" href="#" data-page="items" data-i18n="items">Items</a>
+<a class="navlink" href="#" data-page="mechanics" data-i18n="mechanics">Mechanics</a>
+<a class="navlink" href="#" data-page="modes" data-i18n="modes">Game modes</a>
+<a class="navlink" href="#" data-page="updates" data-i18n="updates">Updates</a>
+</nav><div class="navgroup" data-i18n="community">Community</div><a class="navlink" href="#" data-page="about" data-i18n="about">About this wiki</a></aside>
+<main class="article">
+<div class="crumb" id="crumb">Sus Horror Wiki › Main page</div>
+<div class="title-row"><h1 id="pageTitle">Welcome to Sus Horror Wiki!</h1><span class="tag" data-i18n="unofficial">Community wiki</span></div>
+<div id="pageContent">
+<section class="welcome"><div><h2 data-i18n="welcomeTitle">Welcome, player!</h2><p data-i18n="welcomeText">This is a fan-made encyclopedia about Sus Horror. Explore the wiki, discover pages, and help build a useful guide for the community.</p></div><img src="assets/sus-horror-logo.webp" alt="Sus Horror"></section>
+<div class="notice" data-i18n="notice">This wiki is just getting started. Game information and images will be added as they are provided and verified.</div>
+<h2 class="section-title" data-i18n="explore">Explore Sus Horror</h2>
+<div class="tiles">
+<a class="tile" href="#" data-page="characters"><strong data-i18n="characters">Characters</strong><span data-i18n="charactersDesc">Meet the characters from the game.</span></a>
+<a class="tile" href="#" data-page="monsters"><strong data-i18n="monsters">Monsters</strong><span data-i18n="monstersDesc">Discover the creatures and threats.</span></a>
+<a class="tile" href="#" data-page="locations"><strong data-i18n="locations">Locations</strong><span data-i18n="locationsDesc">Browse places found in the game.</span></a>
+<a class="tile" href="#" data-page="items"><strong data-i18n="items">Items</strong><span data-i18n="itemsDesc">A catalogue of useful objects.</span></a>
+<a class="tile" href="#" data-page="mechanics"><strong data-i18n="mechanics">Mechanics</strong><span data-i18n="mechanicsDesc">Learn how the game works.</span></a>
+<a class="tile" href="#" data-page="updates"><strong data-i18n="updates">Updates</strong><span data-i18n="updatesDesc">Keep track of game updates.</span></a>
+</div>
+<h2 class="section-title" data-i18n="gettingStarted">Getting started</h2>
+<p data-i18n="gettingText">Choose a category from the navigation menu or use the search bar. Empty pages are placeholders until verified game details are added.</p>
+</div>
+<div id="searchResults" class="results hidden"></div>
+</main>
+<aside class="rightbox"><h3 data-i18n="wikiInfo">Wiki information</h3><img src="assets/sus-games-logo.webp" alt="Sus Games logo"><p><b data-i18n="project">Project</b>: Sus Horror Wiki</p><p><b data-i18n="status">Status</b>: <span data-i18n="inProgress">In progress</span></p><p data-i18n="rightNote">A community project. Content will be added as the wiki grows.</p></aside>
+</div>
+<footer class="footer"><span>Sus Horror Wiki · <span data-i18n="fanProject">An unofficial fan project</span></span><span data-i18n="footerNote">Built for the community. Not affiliated with the game creators.</span></footer>
+<script>
+const pages={
+home:{en:"Welcome to Sus Horror Wiki!",ru:"Добро пожаловать в Sus Horror Wiki!"},
+characters:{en:"Characters",ru:"Персонажи",descEn:"Character pages will appear here when information is added.",descRu:"Здесь появятся страницы персонажей, когда будет добавлена информация."},
+monsters:{en:"Monsters",ru:"Монстры",descEn:"Monster pages will appear here when information is added.",descRu:"Здесь появятся страницы монстров, когда будет добавлена информация."},
+locations:{en:"Locations",ru:"Локации",descEn:"Location pages will appear here when information is added.",descRu:"Здесь появятся страницы локаций, когда будет добавлена информация."},
+items:{en:"Items",ru:"Предметы",descEn:"Item pages will appear here when information is added.",descRu:"Здесь появятся страницы предметов, когда будет добавлена информация."},
+mechanics:{en:"Mechanics",ru:"Механики",descEn:"Game mechanic pages will appear here when information is added.",descRu:"Здесь появятся страницы игровых механик, когда будет добавлена информация."},
+modes:{en:"Game modes",ru:"Режимы игры",descEn:"Game mode pages will appear here when information is added.",descRu:"Здесь появятся страницы режимов игры, когда будет добавлена информация."},
+updates:{en:"Updates",ru:"Обновления",descEn:"A history of game updates will be added here.",descRu:"Здесь появится история обновлений игры."},
+about:{en:"About this wiki",ru:"Об этой Wiki",descEn:"This is an unofficial community wiki for Sus Horror. Its goal is to collect verified information about the game in one place.",descRu:"Это неофициальная Wiki сообщества по Sus Horror. Её цель — собрать проверенную информацию об игре в одном месте."}
+};
+const dict={
+en:{subtitle:"The community encyclopedia",searchBtn:"Search",navigation:"Navigation",home:"Main page",characters:"Characters",monsters:"Monsters",locations:"Locations",items:"Items",mechanics:"Mechanics",modes:"Game modes",updates:"Updates",community:"Community",about:"About this wiki",unofficial:"Community wiki",welcomeTitle:"Welcome, player!",welcomeText:"This is a fan-made encyclopedia about Sus Horror. Explore the wiki, discover pages, and help build a useful guide for the community.",notice:"This wiki is just getting started. Game information and images will be added as they are provided and verified.",explore:"Explore Sus Horror",charactersDesc:"Meet the characters from the game.",monstersDesc:"Discover the creatures and threats.",locationsDesc:"Browse places found in the game.",itemsDesc:"A catalogue of useful objects.",mechanicsDesc:"Learn how the game works.",updatesDesc:"Keep track of game updates.",gettingStarted:"Getting started",gettingText:"Choose a category from the navigation menu or use the search bar. Empty pages are placeholders until verified game details are added.",wikiInfo:"Wiki information",project:"Project",status:"Status",inProgress:"In progress",rightNote:"A community project. Content will be added as the wiki grows.",fanProject:"An unofficial fan project",footerNote:"Built for the community. Not affiliated with the game creators.",placeholder:"Search Sus Horror Wiki…",empty:"No matching pages found.",searchHeading:"Search results"},
+ru:{subtitle:"Энциклопедия сообщества",searchBtn:"Найти",navigation:"Навигация",home:"Главная страница",characters:"Персонажи",monsters:"Монстры",locations:"Локации",items:"Предметы",mechanics:"Механики",modes:"Режимы игры",updates:"Обновления",community:"Сообщество",about:"Об этой Wiki",unofficial:"Wiki сообщества",welcomeTitle:"Добро пожаловать, игрок!",welcomeText:"Это фанатская энциклопедия по Sus Horror. Исследуй Wiki, открывай статьи и помогай создавать полезный справочник для сообщества.",notice:"Wiki только начинает развиваться. Информация об игре и изображения будут добавляться по мере получения и проверки.",explore:"Исследуй Sus Horror",charactersDesc:"Знакомство с персонажами игры.",monstersDesc:"Сведения о существах и угрозах.",locationsDesc:"Места, встречающиеся в игре.",itemsDesc:"Каталог полезных предметов.",mechanicsDesc:"Как устроена игра.",updatesDesc:"История обновлений игры.",gettingStarted:"С чего начать",gettingText:"Выбери категорию в меню навигации или воспользуйся поиском. Пустые страницы — это заготовки, пока не добавлена проверенная информация.",wikiInfo:"Информация о Wiki",project:"Проект",status:"Статус",inProgress:"В разработке",rightNote:"Проект сообщества. Материалы будут добавляться по мере развития Wiki.",fanProject:"Неофициальный фанатский проект",footerNote:"Создано для сообщества. Не связано с разработчиками игры.",placeholder:"Поиск по Sus Horror Wiki…",empty:"Подходящих страниц не найдено.",searchHeading:"Результаты поиска"}
+};
+let lang="en";
+function applyLang(){document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(el=>{let k=el.dataset.i18n;if(dict[lang][k])el.textContent=dict[lang][k]});document.getElementById("searchInput").placeholder=dict[lang].placeholder;document.getElementById("langBtn").textContent=lang==="en"?"Русский":"English";let active=document.querySelector(".navlink.active");if(active)showPage(active.dataset.page,false)}
+function showPage(key,update=true){let p=pages[key]||pages.home;document.querySelectorAll("[data-page]").forEach(a=>a.classList.toggle("active",a.dataset.page===key));document.getElementById("pageTitle").textContent=p[lang];document.getElementById("crumb").textContent="Sus Horror Wiki › "+p[lang];let content=document.getElementById("pageContent"),results=document.getElementById("searchResults");results.classList.add("hidden");content.classList.remove("hidden");
+if(key==="home"){content.innerHTML=`<section class="welcome"><div><h2>${dict[lang].welcomeTitle}</h2><p>${dict[lang].welcomeText}</p></div><img src="assets/sus-horror-logo.webp" alt="Sus Horror"></section><div class="notice">${dict[lang].notice}</div><h2 class="section-title">${dict[lang].explore}</h2><div class="tiles">${["characters","monsters","locations","items","mechanics","updates"].map(k=>`<a class="tile" href="#" data-page="${k}"><strong>${dict[lang][k]}</strong><span>${dict[lang][k+"Desc"]||""}</span></a>`).join("")}</div><h2 class="section-title">${dict[lang].gettingStarted}</h2><p>${dict[lang].gettingText}</p>`}
+else{content.innerHTML=`<div class="notice">${lang==="en"?"This section is ready for verified information from the game. No details have been invented.":"Этот раздел готов к заполнению проверенной информацией из игры. Никакие сведения не выдуманы."}</div><p>${lang==="en"?p.descEn:p.descRu}</p><h2 class="section-title">${lang==="en"?"Articles":"Статьи"}</h2><p style="color:#72777d">${lang==="en"?"There are no articles in this category yet.":"В этой категории пока нет статей."}</p>`}
+if(update)history.pushState({key},"","#"+key)}
+document.addEventListener("click",e=>{let a=e.target.closest("[data-page]");if(a){e.preventDefault();showPage(a.dataset.page)}});
+document.getElementById("langBtn").addEventListener("click",()=>{lang=lang==="en"?"ru":"en";applyLang()});
+document.getElementById("searchForm").addEventListener("submit",e=>{e.preventDefault();let q=document.getElementById("searchInput").value.trim().toLowerCase();let found=Object.entries(pages).filter(([k,p])=>(p.en+" "+p.ru+" "+k).toLowerCase().includes(q));document.getElementById("pageContent").classList.add("hidden");let r=document.getElementById("searchResults");r.classList.remove("hidden");document.getElementById("pageTitle").textContent=dict[lang].searchHeading;document.getElementById("crumb").textContent="Sus Horror Wiki › "+dict[lang].searchHeading;r.innerHTML=q?found.map(([k,p])=>`<div class="result"><a href="#" data-page="${k}">${p[lang]}</a><small>Sus Horror Wiki</small></div>`).join("")||`<p>${dict[lang].empty}</p>`:`<p>${dict[lang].empty}</p>`});
+window.addEventListener("popstate",()=>showPage(location.hash.slice(1)||"home",false));
+if(location.hash)showPage(location.hash.slice(1),false);
+</script>
+</body></html>
